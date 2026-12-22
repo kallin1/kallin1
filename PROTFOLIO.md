@@ -1,4 +1,4 @@
-# 포트폴리오
+# 프로젝트
 
 ## 🍳 [RatBox (냉따뚜이)](https://github.com/Cold-Ratatouille/RatBox-BE)
 
