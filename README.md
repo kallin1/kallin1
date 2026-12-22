@@ -1,5 +1,3 @@
-# Hi, I'm kalli 👋
-
 Backend developer working with **Java · Spring Boot** and **FastAPI**, and building AI agents with **LangGraph**.
 
 ## 💻 What I Work On
