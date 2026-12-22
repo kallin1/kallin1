@@ -1,5 +1,3 @@
-Backend developer working with **Java · Spring Boot** and **FastAPI**, and building AI agents with **LangGraph**.
-
 ## 💻 What I Work On
 
 - **Backend**: REST API design, JWT authentication, data modeling, query optimization
