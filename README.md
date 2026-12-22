@@ -1,10 +1,6 @@
-## 💻 What I Work On
+Backend developer focused on building AI services end to end, from API and database design to LLM agent development and cloud deployment.
 
-- **Backend**: REST API design, JWT authentication, data modeling, query optimization
-- **AI**: LangGraph agents, RAG, tracing and evaluation with Langfuse
-- **Infra**: Docker, automated deployment to AWS and GCP with GitHub Actions
-
-👉 **[See my projects](https://github.com/kallin1/kallin1/blob/main/PORTFOLIO.md)** (in Korean)
+👉 **[See my projects](https://github.com/kallin1/kallin1/blob/main/PORTFOLIO.md)** 
 
 <!-- Fill this in, then delete this line and the closing line below to show it
 ## 🎓 Background
