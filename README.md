@@ -46,5 +46,6 @@ Backend developer working with **Java · Spring Boot** and **FastAPI**, and buil
 
 ## 📫 Contact
 
-- **Email**: [kedia1004@gmail.com](mailto:kedia1004@gmail.com)
+- **Email**: [kalli.dikim@gmail.com](mailto:kedia1004@gmail.com)
 - **Blog**: [velog.io/@kallin](https://velog.io/@kallin/posts)
+- **LinkedIn**" 
