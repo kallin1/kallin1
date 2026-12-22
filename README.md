@@ -1,62 +1,52 @@
-### 👨‍💻 About Me
-- 🔭 백엔드(Java, Spring Boot) 기반 서비스 개발
-- 🤖 LangGraph, RAG, AI Agent를 활용한 AI 서비스 개발
-- ☁️ Docker와 AWS(EC2, S3), NaverCloud를 이용한 배포/인프라 구성
+# Hi, I'm kalli 👋
 
----
+Backend developer working with **Java · Spring Boot** and **FastAPI**, and building AI agents with **LangGraph**.
 
-### 🛠 Tech Stack
+## 💻 What I Work On
 
-**Backend**
-<p>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST%20API-FF6C37?style=for-the-badge&logo=fastapi&logoColor=white" />
-</p>
+- **Backend**: REST API design, JWT authentication, data modeling, query optimization
+- **AI**: LangGraph agents, RAG, tracing and evaluation with Langfuse
+- **Infra**: Docker, automated deployment to AWS and GCP with GitHub Actions
 
-**Database**
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
+👉 **[See my projects](https://github.com/kallin1/kallin1/blob/main/PORTFOLIO.md)** (in Korean)
 
-**Server / Deployment**
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Naver%20Cloud-03C75A?style=for-the-badge&logo=naver&logoColor=white" />
-</p>
+<!-- Fill this in, then delete this line and the closing line below to show it
+## 🎓 Background
 
-**AI**
-<p>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge&logo=OpenAI&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI%20Agent-000000?style=for-the-badge&logo=robotframework&logoColor=white" />
-  <img src="https://img.shields.io/badge/Langfuse-000000?style=for-the-badge&logo=langchain&logoColor=white" />
-</p>
+| | Details | Period |
+|---|---|---|
+| Education | University, Major | YYYY.MM – YYYY.MM |
+| Training | Program, Organization | YYYY.MM – YYYY.MM |
+| Certification | Name | YYYY.MM |
+| Award | Competition, Prize | YYYY.MM |
+-->
 
----
+## 🛠 Tech Stack
 
-### 🐍 Contribution Snake
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kallin1/kallin1/output/github-contribution-grid-snake.svg" alt="snake animation" />
-</p>
+**Backend**<br>
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
----
+**AI**<br>
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-E11312?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-4B5BD6?style=flat-square)
 
-### 🔗 Connect with me
-<p align="center">
-  <a href="https://www.linkedin.com/in/your-linkedin/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:kedia1004@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://velog.io/@kallin/posts">
-    <img src="https://img.shields.io/badge/Blog-000000?style=for-the-badge&logo=hashnode&logoColor=white" />
-  </a>
-</p>
+**Database**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2980B9,100:6DD5FA&height=100&section=footer" />
+**Infra**<br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-EC2_·_S3_·_RDS-FF9900?style=flat-square)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Naver Cloud](https://img.shields.io/badge/Naver_Cloud-03C75A?style=flat-square&logo=naver&logoColor=white)
+
+## 📫 Contact
+
+- **Email**: [kedia1004@gmail.com](mailto:kedia1004@gmail.com)
+- **Blog**: [velog.io/@kallin](https://velog.io/@kallin/posts)
